@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monilie: chat and voice for you and your friends</title>
+<meta name="description" content="A chat app for Windows with servers, voice channels and direct messages, hosted on your own PC.">
+<meta property="og:title" content="Monilie">
+<meta property="og:description" content="Chat and voice for you and your friends, hosted on your own PC.">
+<meta property="og:image" content="https://zippysways.github.io/monilie/screenshot.png">
+<link rel="icon" href="logo.svg">
+<style>
+:root { color-scheme: dark; --rail: #0c1a1c; --side: #122427; --line: #2b494d; --text: #e8f1ed; --muted: #a3bab6; --pink: #ff9fb8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--rail); color: var(--text); font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+a { color: #8fd6e8; }
+:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
+main, footer { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.hero { padding: 72px 0 40px; }
+.hero > img { width: 76px; height: 76px; margin-left: -6px; }
+h1 { font-size: clamp(38px, 7vw, 66px); line-height: 1.05; letter-spacing: -.03em; margin: 16px 0; max-width: 13em; text-wrap: balance; }
+.hero p { max-width: 36em; color: var(--muted); font-size: 19px; margin: 0 0 28px; }
+.button { display: inline-block; background: var(--pink); color: #3a0d1c; font-weight: 700; text-decoration: none; padding: 13px 24px; border-radius: 50px 50px 50px 14px; }
+.button:hover { filter: brightness(1.07); }
+.note { font-size: 15px !important; margin-top: 14px !important; }
+.shot { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 36px 48px; padding: 64px 0; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 6px; }
+.features p, .start p, .start li { color: var(--muted); margin: 0; }
+.start { border-top: 1px solid var(--line); padding: 56px 0 72px; }
+.start h2 { font-size: 30px; margin-bottom: 16px; }
+.start ol { margin: 0 0 20px; padding-left: 22px; display: grid; gap: 10px; max-width: 42em; }
+.start strong { color: var(--text); }
+footer { border-top: 1px solid var(--line); padding-top: 22px; padding-bottom: 40px; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="logo.svg" alt="">
+    <h1>Chat and voice for you and your friends</h1>
+    <p>Monilie gives your group its own servers, voice channels and direct messages. It runs from your PC, so your conversations stay with you.</p>
+    <a class="button" href="https://github.com/ZippysWays/monilie/releases/latest">Download for Windows</a>
+    <p class="note">Free. Windows may warn that the installer isn't signed: choose More info, then Run anyway.</p>
+  </section>
+  <img class="shot" src="screenshot.png" width="1280" height="800" alt="Monilie showing a server with text and voice channels, a conversation and its members">
+  <section class="features">
+    <div><h2>Servers and channels</h2><p>Make a space for your group with its own icon and banner, then invite people with a link.</p></div>
+    <div><h2>Voice channels</h2><p>Click to join and talk with up to ten people. Voice goes straight between your computers.</p></div>
+    <div><h2>Messages with more in them</h2><p>Reply, react, mention, edit and share pictures. Search finds it all again later.</p></div>
+    <div><h2>Profiles</h2><p>Add a picture, a banner or a colour of your own, and a few words about you.</p></div>
+    <div><h2>Encrypted on disk</h2><p>Messages, profiles and pictures are stored encrypted on the host's PC.</p></div>
+    <div><h2>Updates itself</h2><p>New versions download in the background. Restart when it suits you.</p></div>
+  </section>
+  <section class="start">
+    <h2>Get your friends in</h2>
+    <ol>
+      <li><strong>One person hosts.</strong> In Settings, then App, they turn on "Let people on my network join".</li>
+      <li><strong>Send the invite.</strong> Open your server and copy its link.</li>
+      <li><strong>Everyone else connects.</strong> In Settings, then App, they choose Connect and paste the link.</li>
+    </ol>
+    <p>For now, everyone needs to be on the same home network, and the host's Monilie needs to be open.</p>
+  </section>
+</main>
+<footer>Monilie is made by ZippysWays. <a href="https://github.com/ZippysWays/monilie">See it on GitHub</a></footer>
+</body>
+</html>
